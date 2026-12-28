@@ -1,0 +1,8 @@
+name: "free_gpu_model_test"
+title: "Free GPU Model Test"
+description: "Test an open model on a free or ephemeral GPU notebook within its quota, proving hardware fit and capturing a reproducible recipe before the session ends."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

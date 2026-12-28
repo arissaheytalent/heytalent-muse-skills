@@ -1,0 +1,5 @@
+name: "last30days"
+title: "Last 30 Days Research"
+description: "Research what people posted, engaged with, and debated about a topic in the last 30 days across social, community, market, and web sources."
+category: "Work and knowledge"
+include_in_prompt: true

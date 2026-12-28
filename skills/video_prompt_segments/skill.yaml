@@ -1,0 +1,5 @@
+name: "video_prompt_segments"
+title: "Video Prompt Segments"
+description: "Split a video idea into timed prompt segments with continuity anchors, camera direction, dialogue, and handoff frames for AI video tools."
+category: "Work and knowledge"
+include_in_prompt: true

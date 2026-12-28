@@ -1,0 +1,5 @@
+name: "ponytail"
+title: "Ponytail"
+description: "Solve coding and production tasks with the smallest complete change, reusing what exists before adding tools, code, or complexity."
+category: "Work and knowledge"
+include_in_prompt: true

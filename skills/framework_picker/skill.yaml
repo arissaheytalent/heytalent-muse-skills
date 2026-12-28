@@ -1,0 +1,5 @@
+name: "framework_picker"
+title: "Framework Picker (/framework)"
+description: "Overlay picker framework narasi untuk semua skill video bernarasi: memilih satu dari 8 framework naskah (HIC, PREP, HEAR, IDEA, MAP, SIP, TELL, PASA) berdasarkan tujuan video sebelum naskah ditulis, deklarasi FRAMEWORK wajib di intake, kolom beat di scene table host, template kalimat per beat, timing, dan QC payoff-menjawab-hook. Companion overlay seperti /hidup dan /render, tidak menggantikan skill host. Dikunci kreator 2026-12-27."
+category: "Video"
+include_in_prompt: true

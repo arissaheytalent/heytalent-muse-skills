@@ -1,0 +1,230 @@
+{
+  "version": "2026.12.28",
+  "skills": [
+    {
+      "name": "animation_style_packs",
+      "description": "Empat style pack animasi vertikal render-by-code bernama sendiri:",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "awesome_muse_prompts",
+      "description": "Perpustakaan referensi 132 prompt gambar/video Muse per topik (data/prompts.json + topics/). Read-only, inspirasi mekanisme saja. Adaptasi museaigen/awesome-muse-prompts (MIT), vendor di vendor/awesome-muse-prompts (tanp",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "bedah_video",
+      "description": "Bedah Objek (/bedah): explainer LANDSCAPE 16:9 render-by-code satu hero",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "creator_trend_research",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "diorama_video",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "dynamic_presenter_reel",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "earshot",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "emil_animation",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "framework_picker",
+      "description": "Overlay picker framework narasi untuk semua skill video bernarasi:",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "free_gpu_model_test",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "google_flow_video_production",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "humanizer",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "hyperframes",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "last30days",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "motion_broll",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "muse_active_learning",
+      "description": "Belajar dari koreksi pemilik akun: saat mentok, cek memori/metode lama dulu, cari cara baru bila perlu, uji atas persetujuan, catat metode yang terbukti. Adaptasi shuo4476-ship-it/muse-active-learning (MIT), vendor di ve",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "muse_doctor",
+      "description": "Audit kesehatan workspace/skill Muse sebelum dibagikan: deteksi pola secret, instruksi remote-exec berbahaya, skill rusak, konteks membengkak. Read-only, stdlib Python. Adaptasi rinke-zk/muse-doctor (MIT), vendor di vend",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "muse_skill_manager",
+      "description": "Inventaris skill terpasang (sistem + custom), deteksi duplikat/konflik/skill menganggur, panel kesehatan. Read-only. Adaptasi zhenbai123/muse-skill-manager (MIT), vendor di vendor/muse-skill-manager.",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "muse_skill_scout",
+      "description": "Cari repo skill Muse yang direkomendasikan orang, saring engagement/lisensi/red-flag, laporan saja tanpa install otomatis. Adaptasi HUANG-J-J/muse-skill-scout (MIT), vendor di vendor/muse-skill-scout.",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "muse_video_prompt",
+      "description": "Workflow prompt video Muse bawaan: template enam bagian, durasi eksplisit, sambung segmen >30 detik, verifikasi frame. Adaptasi masonmosen/muse-video-prompt-skill (MIT), vendor di vendor/muse-video-prompt-skill. Pelengka",
+      "files": [
+        "SKILL.md"
+      ]
+    },
+    {
+      "name": "phone_first_web_ui_check",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "ponytail",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "remotion",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "sculta",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "social_publishing_package_check",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "sound_effects",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "stop-slop",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "video_prompt_segments",
+      "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "youtube_agent_skill",
+      "description": "",
+      "files": [
+        "SKILL.md"
+      ]
+    }
+  ]
+}

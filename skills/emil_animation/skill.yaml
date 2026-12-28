@@ -1,0 +1,5 @@
+name: "emil_animation"
+title: "Emil Animation"
+description: "Three Emil Kowalski animation skills: find where motion belongs, build it with exact curve/duration tokens, review it strict. Read-only wrapper, tested on one beat, upstream not installed."
+category: "Work and knowledge"
+include_in_prompt: true

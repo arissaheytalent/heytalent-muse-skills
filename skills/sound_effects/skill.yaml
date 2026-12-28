@@ -1,0 +1,5 @@
+name: "sound_effects"
+title: "Sound Effects"
+description: "Measured sound pass for motion-graphics video: cue list, beat-grid check, one real CC0 sound effect per movement, mix measured on the exported MP4. Read-only wrapper, not yet run or tested."
+category: "Work and knowledge"
+include_in_prompt: true

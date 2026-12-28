@@ -1,0 +1,11 @@
+name: "social_publishing_package_check"
+title: "Social Publishing Package Check"
+description: "Assemble and verify the complete multi-destination post package, including bilingual copy, cover, and companion story, before approval or upload."
+category: "Work and knowledge"
+include_in_prompt: true
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active

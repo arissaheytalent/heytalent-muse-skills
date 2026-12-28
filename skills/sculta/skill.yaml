@@ -1,0 +1,5 @@
+name: "sculta"
+title: "Sculta"
+description: "Create, inspect, render, and export watertight 3D polyhedral models with the Sculta headless Rust engine, including GLB, STEP, STL, OBJ, SVG blueprints, and PNG previews."
+category: "Work and knowledge"
+include_in_prompt: true

@@ -1,0 +1,8 @@
+name: "dynamic_presenter_reel"
+title: "Dynamic Presenter Reel"
+description: "Build and check a vertical presenter reel whose layout, background, and visual proof change with the narration, showing the presenter only where voice and lips fit."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

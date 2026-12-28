@@ -1,0 +1,5 @@
+name: "stop-slop"
+title: "Stop Slop"
+description: "Remove predictable AI writing patterns from Indonesian or English prose, scripts, and captions, then score directness, rhythm, trust, authenticity, and density."
+category: "Work and knowledge"
+include_in_prompt: true

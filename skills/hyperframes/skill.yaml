@@ -1,0 +1,5 @@
+name: "hyperframes"
+title: "HyperFrames"
+description: "Make, edit, animate, preview, and render HTML based videos with HyperFrames, including vertical clips, captions, overlays, explainers, charts, and title cards."
+category: "Work and knowledge"
+include_in_prompt: true

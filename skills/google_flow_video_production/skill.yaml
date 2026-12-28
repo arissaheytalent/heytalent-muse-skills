@@ -1,0 +1,5 @@
+name: "google_flow_video_production"
+title: "Google Flow Video Production"
+description: "Plan Google Flow / Veo video production: shot lists, continuity, character and scene references, segment prompts, and QA before any generation."
+category: "Work and knowledge"
+include_in_prompt: true

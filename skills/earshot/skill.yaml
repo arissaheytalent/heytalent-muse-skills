@@ -1,0 +1,5 @@
+name: "earshot"
+title: "Earshot"
+description: "Ears and sound effects for coding agents: describe, match, and critique audio, and render SFX in code (pop, whoosh, foley) on CPU with no audio model."
+category: "Work and knowledge"
+include_in_prompt: true

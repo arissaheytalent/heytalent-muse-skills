@@ -1,0 +1,5 @@
+name: "motion_broll"
+title: "Motion Broll"
+description: "Motion-graphic B-roll timed to spoken words: one element that morphs and never cuts, spring motion, one change per beat. Read-only wrapper, not yet run or tested."
+category: "Work and knowledge"
+include_in_prompt: true

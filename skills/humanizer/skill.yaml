@@ -1,0 +1,5 @@
+name: "humanizer"
+title: "Humanizer"
+description: "Rewrite AI-sounding Indonesian or English text so it reads natural and human, in the writer voice, without changing facts or meaning."
+category: "Work and knowledge"
+include_in_prompt: true

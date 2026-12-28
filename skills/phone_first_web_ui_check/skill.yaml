@@ -1,0 +1,8 @@
+name: "phone_first_web_ui_check"
+title: "Phone First Web UI Check"
+description: "Build and verify a deployed web app at phone size with rendered screenshots of every page and state, proving visual polish, live chat behavior, and every seat in a shared agent room before reporting done."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

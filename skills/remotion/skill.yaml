@@ -1,0 +1,5 @@
+name: "remotion"
+title: "Remotion"
+description: "Create, edit, caption, preview, and render programmatic videos with Remotion and React using the official Remotion agent skills."
+category: "Work and knowledge"
+include_in_prompt: true
