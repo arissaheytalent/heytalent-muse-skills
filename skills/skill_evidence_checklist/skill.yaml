@@ -1,0 +1,5 @@
+name: "skill_evidence_checklist"
+title: "Skill Evidence Checklist"
+description: "Audit daftar skill jadi ceklist bukti: hitung teruji/terbukti/gagal/belum, tandai duplikat klaster, dan gerbang masuk repo — hanya skill berlisensi jelas yang lolos uji sampel yang boleh ditambah."
+category: "Meta"
+include_in_prompt: true

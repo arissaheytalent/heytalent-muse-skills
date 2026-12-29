@@ -4,7 +4,7 @@ Repo khusus skill Muse yang dikurasi dan diuji tim HeyTalent, diperbarui berkala
 Tujuannya satu: rekan satu tim tinggal clone, pasang, dan langsung pakai skill yang sama —
 tanpa mondar-mandir kirim file dan tanpa menebak mana yang sudah terbukti jalan.
 
-Versi: **2026.12.28** · 29 skill · lihat [catalog.json](catalog.json) dan [CHANGELOG.md](CHANGELOG.md)
+Versi: **2026.12.29** · 33 skill · lihat [catalog.json](catalog.json) dan [CHANGELOG.md](CHANGELOG.md)
 
 ## Cara pasang (untuk rekan tim)
 
@@ -30,11 +30,11 @@ git pull
 
 | Kelompok | Skill |
 |---|---|
-| Video render-by-code | `diorama_video`, `bedah_video`, `animation_style_packs` (/kolase /bongkar /gamejadul /simrumah), `framework_picker`, `dynamic_presenter_reel`, `hyperframes`, `remotion`, `motion_broll`, `sound_effects`, `emil_animation` |
+| Video render-by-code | `diorama_video`, `bedah_video`, `animation_style_packs` (/kolase /bongkar /gamejadul /simrumah), `framework_picker`, `dynamic_presenter_reel`, `hyperframes`, `remotion`, `motion_broll`, `sound_effects`, `emil_animation`, `sample_first_video_production`, `ffmpeg_finishing`, `safe_zone_overlay` |
 | Produksi AI video | `google_flow_video_production`, `video_prompt_segments`, `muse_video_prompt`, `awesome_muse_prompts` |
 | Konten & riset | `creator_trend_research`, `last30days`, `youtube_agent_skill`, `social_publishing_package_check`, `humanizer`, `stop-slop` |
 | Audio & 3D | `earshot`, `sculta`, `free_gpu_model_test` |
-| Meta-skill Muse | `muse_doctor`, `muse_skill_manager`, `muse_skill_scout`, `muse_active_learning`, `ponytail`, `phone_first_web_ui_check` |
+| Meta-skill Muse | `muse_doctor`, `muse_skill_manager`, `muse_skill_scout`, `muse_active_learning`, `ponytail`, `phone_first_web_ui_check`, `skill_evidence_checklist` |
 
 ## Aturan main
 
@@ -56,4 +56,5 @@ git diff                   # periksa perubahan
 # naikkan versi di catalog.json + CHANGELOG.md, lalu commit & push
 ```
 
+Ceklist bukti tiap skill: [EVIDENCE-CHECKLIST.md](EVIDENCE-CHECKLIST.md).
 Detail alur: [UPDATING.md](UPDATING.md). Atribusi upstream: [ATTRIBUTION.md](ATTRIBUTION.md).

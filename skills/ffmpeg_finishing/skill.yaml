@@ -1,0 +1,5 @@
+name: "ffmpeg_finishing"
+title: "FFmpeg Finishing"
+description: "Finishing video/audio lokal dengan ffmpeg: potong, gabung, resize 9:16, ekstrak audio, loudnorm -14 LUFS dan ukur true peak, verifikasi ffprobe sebelum klaim beres. Tanpa API key, tanpa biaya."
+category: "Video"
+include_in_prompt: true

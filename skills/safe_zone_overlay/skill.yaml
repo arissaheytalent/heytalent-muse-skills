@@ -1,0 +1,5 @@
+name: "safe_zone_overlay"
+title: "Safe Zone Overlay"
+description: "Zona aman layar video vertikal 9:16 Reels/Shorts/TikTok: tabel koordinat 1080x1920, aturan teks/wajah/watermark/cover, skrip overlay grid PNG buat cek frame, gerbang lolos/gagal sebelum posting."
+category: "Video"
+include_in_prompt: true

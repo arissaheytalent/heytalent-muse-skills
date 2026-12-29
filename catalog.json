@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.28",
+  "version": "2026.12.29",
   "skills": [
     {
       "name": "animation_style_packs",
@@ -59,6 +59,14 @@
     {
       "name": "emil_animation",
       "description": "",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "ffmpeg_finishing",
+      "description": "Finishing video/audio lokal dengan ffmpeg: potong, gabung, resize 9:16, ekstrak audio, loudnorm -14 LUFS dan ukur true peak, verifikasi ffprobe sebelum klaim beres. Tanpa API key, tanpa biaya.",
       "files": [
         "SKILL.md",
         "skill.yaml"
@@ -180,10 +188,36 @@
       ]
     },
     {
+      "name": "safe_zone_overlay",
+      "description": "Zona aman layar video vertikal 9:16 Reels/Shorts/TikTok: tabel koordinat 1080x1920, aturan teks/wajah/watermark/cover, skrip overlay grid PNG buat cek frame, gerbang lolos/gagal sebelum posting.",
+      "files": [
+        "SKILL.md",
+        "skill.yaml",
+        "scripts/safe_zone_overlay.py"
+      ]
+    },
+    {
+      "name": "sample_first_video_production",
+      "description": "Disiplin produksi video sampel-dulu: petakan skill per tahap, narasi+storyboard disetujui, still dinilai, sampel 5-10 detik lolos uji mute/hapus teks, baru render utuh. Narasi dan visual wajib nyambung per kata pemicu.",
+      "files": [
+        "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
       "name": "sculta",
       "description": "",
       "files": [
         "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "skill_evidence_checklist",
+      "description": "Audit daftar skill jadi ceklist bukti: hitung teruji/terbukti/gagal/belum, tandai duplikat klaster, dan gerbang masuk repo — hanya skill berlisensi jelas yang lolos uji sampel yang boleh ditambah.",
+      "files": [
+        "SKILL.md",
+        "check_evidence.py",
         "skill.yaml"
       ]
     },

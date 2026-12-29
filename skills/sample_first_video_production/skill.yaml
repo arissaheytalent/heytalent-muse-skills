@@ -1,0 +1,5 @@
+name: "sample_first_video_production"
+title: "Sample-First Video Production"
+description: "Disiplin produksi video sampel-dulu: petakan skill per tahap, narasi+storyboard disetujui, still dinilai, sampel 5-10 detik lolos uji mute/hapus teks, baru render utuh. Narasi dan visual wajib nyambung per kata pemicu."
+category: "Video"
+include_in_prompt: true
