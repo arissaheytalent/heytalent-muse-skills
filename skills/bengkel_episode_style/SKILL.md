@@ -75,6 +75,13 @@ sudah dipakai; uji still + cek HP dulu sebelum episode):
   blur latar, tepi putih tipis, highlight dalam. Buktikan
   transparansinya di atas konten kontras; gelapkan tint sampai
   teks terbaca ukuran HP. Kartu putih flat generik = gagal.
+- **Highlight/shine liquid glass wajib ter-clip di dalam border
+  radius kartu** (mask/clip rounded-rect kartu, inset tepi):
+  kampul putih transparan tidak boleh keluar kotak, menonjol di
+  sudut, atau membentuk tepi kedua/dobel. Border kartu digambar
+  terakhir sebagai satu garis. Highlight keluar kotak = gagal
+  audit, perbaiki sebelum render final (cacat ditangkap kreator
+  30 Des 2026 di contoh tema D Aurora).
 - Background senada tema + corak/nuansa topik episode. Background
   generik (gelap grid, gradient asal) dilarang.
 - Aksen oranye bengkel `#ff7a00`, kuning sorotan `#ffb703`, krem
@@ -217,8 +224,9 @@ Semua harus ya; satu tidak = perbaiki/render ulang:
 4. Presenter: full body utuh (atau lingkaran perbaikan beralasan),
    tangan utuh, mic kerah, matte bersih, lips per frasa lolos,
    keluar tepat dialog selesai.
-5. Satu warna tema konsisten, liquid glass terbukti, Caveat satu
-   aksen per adegan, tidak ada tumpukan elemen.
+5. Satu warna tema konsisten, liquid glass terbukti, highlight
+   ter-clip radius kartu tidak keluar kotak/dobel tepi, Caveat
+   satu aksen per adegan, tidak ada tumpukan elemen.
 6. Audio terukur -14 LUFS/TP ≤-1, sound pass cue nempel beat,
    detik cek telinga disebut.
 7. Label ASLI/ILUSTRASI benar, angka bukti asli, batas jujur

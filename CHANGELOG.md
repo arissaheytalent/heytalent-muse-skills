@@ -1,6 +1,8 @@
 # Changelog
 
 ## 2026.12.30 — skill style episode Bengkel + push 34
+- Perbaikan bengkel_episode_style: highlight/shine liquid glass wajib
+  ter-clip border radius kartu, keluar kotak/dobel tepi = gagal audit.
 - Tema baru bengkel_episode_style: D Aurora (malam biru-hijau-ungu,
   glass gelap) + E Pearl (mutiara terang, glass terang), palet hex
   usulan belum teruji render, aturan kontras/ASLI/anti-flat.
