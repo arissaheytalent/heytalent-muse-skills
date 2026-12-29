@@ -14,6 +14,7 @@ tapi pilihan tumpang tindih tanpa peta tahap.
 
 | Skill | Bukti (klaim daftar) | Vonis repo HeyTalent |
 |---|---|---|
+| bengkel_episode_style | TERBUKTI DIPAKAI, style Weavon v8 + SOP konten Bengkel, contact frame v8 diekstrak ffmpeg 2026-12-30 | ✅ DITAMBAH 2026-12-30 sebagai skill orisinal tim |
 | safe_zone_overlay | TERUJI, skrip overlay grid jalan 2026-12-29 di cover rea-video v5, angka dari safe-zone tim | ✅ DITAMBAH 2026-12-29 sebagai skill orisinal tim |
 | sample_first_video_production | TERBUKTI DIPAKAI, standar sampel-dulu | ✅ DITAMBAH 2026-12-28 sebagai skill orisinal tim |
 | ffmpeg | TERBUKTI, potong+loudnorm lulus 2026-12-26, produksi | ✅ DITAMBAH sebagai `ffmpeg_finishing` orisinal, diuji ulang 2026-12-28: potong 3→2,0 dtk, loudness terukur -13,99 LUFS, TP -9,99 dBTP |

@@ -28,7 +28,7 @@
 
 - Test the installed PWA as its own surface when the user opens the app that way. A browser tab hides status bar and safe area faults, so check the standalone view for a header sitting whole below the status bar, theme color matching the header and body in light and dark mode, and composer and navigation clear of the bottom inset. Fix the safe area spacing and per scheme theme color together, since either one alone still reads as a cut off header.
 
-- Count identity elements in the screenshot. One logo at one size beside the title, with favicon and PWA icon derived from that same asset. A second mark stacked behind it, a logo at a different size from the title, or a placeholder glyph surviving beside the real logo all fail the screen however correct the asset files are.
+- Count identity elements in every region of the screenshot, not only the header. One logo at one size beside the title where the brief puts it, with favicon and PWA icon derived from that same asset, and no logo leaking into list rows, avatars, or empty states that keep their own icons. A second mark stacked behind it, a logo at a different size from the title, a placeholder glyph surviving beside the real logo, or a patch script stamping the logo onto unintended nodes all fail the screen however correct the asset files are. After a logo or header deploy, re-screenshot the main view and a list view together, since that is where a revert or an overreach shows first.
 
 - Measure heaviness after each deploy before adding polish. Time first paint and a tap on the phone sized view, and check polling frequency, duplicate members or seats, and oversized assets when the user reports slow access. A room that loads late or answers late is not finished, and the cause gets named from measurement rather than guessed.
 
@@ -70,7 +70,9 @@
 
 - Make a queued mention visible while it waits. A bridge with minute level latency needs a pending state or acknowledgement in the room and a stated expected wait, so silence is not read as nobody answering. Test the full path from mention to posted reply with timing, and treat a mention still unanswered past that wait as a failure to repair and report, not as a slow success.
 
-- Keep the watcher lighter than its interval. A polling check or bridge hook finishes well inside its schedule, advances a watermark so finished work is not repeated, and never overlaps its next run. Repeated timeouts mean the design is wrong for the interval, so shorten the check, move detection to a lightweight script, or widen the interval with the user, and say plainly that checks were missed while it timed out.
+- Keep the watcher lighter than its interval. A polling check or bridge hook finishes well inside its schedule, advances a watermark so finished work is not repeated, and never overlaps its next run. Two timeouts in a row mean the design is wrong for the interval, so shorten the check, move detection to a lightweight script, widen the interval, or switch it off, with the user's agreement, and say plainly that checks were missed while it timed out. An agent sized check on a minute level interval left running will keep timing out on schedule.
+
+- Stop a watcher that hits a sign in wall instead of letting it retry on schedule. When a session has logged out and a code or approval only the user can give is needed, surface that once, then pause or widen the watcher with the user's agreement until sign in is restored. Repeated runs against the same sign in page burn schedule capacity, request fresh codes nobody approves, and can starve one time jobs such as a timed publish that need that capacity. Count every recurring watcher's frequency against the schedule budget before adding another, and protect dated one time work first. When sign in returns, inspect any queued replies before sending, so a reply queued before the logout is not posted twice.
 
 ## Report with evidence
 

@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.29",
+  "version": "2026.12.30",
   "skills": [
     {
       "name": "animation_style_packs",
@@ -21,6 +21,15 @@
       "description": "Bedah Objek (/bedah): explainer LANDSCAPE 16:9 render-by-code satu hero",
       "files": [
         "SKILL.md",
+        "skill.yaml"
+      ]
+    },
+    {
+      "name": "bengkel_episode_style",
+      "description": "Style visual episode vertikal Bengkel Repo & Rust (acuan Weavon v8): tema liquid glass satu warna, presenter full body matte hanya saat lips pas, teks kinetic bilingual raksasa, kata pemicu, sound pass SFX, cover ekor 1 ",
+      "files": [
+        "SKILL.md",
+        "references/contact-weavon-v8.svg",
         "skill.yaml"
       ]
     },

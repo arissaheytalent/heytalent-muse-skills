@@ -12,9 +12,17 @@
 
 - Write the publish order and the gap between destinations into the checklist whenever the brief staggers them, such as one platform first and the next hours later. A package ready for every destination is not permission to publish them all at once, and a crossposting route still needs its own slot in that order.
 
+- Lock execution for every slot, not only the order, well before the first slot arrives. Name who uploads each destination, whether that account can use native scheduling or must publish live at the slot, whether an approval card will be needed at that moment, and whether schedule capacity is actually free once recurring watchers are counted. A ready package with no named executor and no reserved capacity is not scheduled, however complete the media is. When the executor question goes unanswered, escalate it with a decision deadline hours ahead of the slot rather than minutes, and keep a manual upload fallback with a reminder ready so silence does not quietly become a missed slot.
+
 ## Assemble every piece before approval
 
 - Prepare the final media for each destination, the full caption in every required language, the cover or thumbnail, and the companion story asset as one package. Ask for approval on the complete package, and name any missing piece as not ready instead of publishing a partial version and patching it later.
+
+- Audit the caption against a written element list before showing it. Name the required elements, such as the greeting, the motivation, and the call to action, and the forbidden ones, such as an explicit boast or a generic line another creator could post unchanged, then check the draft element by element. Every revision keeps all required elements and drops none while fixing the one the user flagged, because fixing tone while losing the greeting just trades one correction for the next.
+
+- Put required attribution where it travels with the post. Credit licensed data, assets, and music in the caption body and in a safe zone end frame, and treat the first comment as a supplement for licence links rather than the only home for credit, because comments sink and do not always travel when a post is shared. Check caption claims in the same pass, so a place outside the city is not written as part of a route inside it and distinct cultures shown in sequence are separated in words rather than left to read as one.
+
+- Name the identity source of any person in the media before approval. Confirm the image came from that person's approved character reference or real photo, and hold the post when it was generated from a description alone, since a face the user does not recognise forces a delete and repost that some destinations cannot undo cleanly.
 
 - Set the cover at upload time. Check the connector doc first for whether a cover can be changed after publishing, and when it cannot, hold the upload until the approved cover is ready.
 
@@ -37,6 +45,8 @@
 - Recheck the latest instruction and the live status immediately before each destination upload. A hold or correction can arrive while an earlier destination is processing, so never announce that a hold is locked until you have verified that destination is not already live, and report honestly when one went out before the hold arrived.
 
 - Publish each destination from the approved package at its place in the written order and gap, and verify each one separately after processing. Check the live caption, cover, opening frame, companion story, and voice over music balance on every destination, not only that the upload was accepted. A platform added track needs the same measured check and user ear check as a mixed in one, because its level is chosen after upload.
+
+- Treat an approval blocked or interrupted publish as unknown until checked. When a slot passes waiting on an approval card, tell the user at once that the slot is slipping and what tap unblocks it, rather than reporting the schedule as intact. When a publish is cut by a restart or a dropped session, check the account's live posts for a duplicate before publishing again, then report the real live time against the planned slot.
 
 - Prove an auto crossposting route on its first real slot instead of assuming it fired. Confirm the crossed post exists on the receiving account, remember that comments and pinned information usually do not cross with it, and keep a manual fallback ready for that first slot.
 

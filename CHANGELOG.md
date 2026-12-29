@@ -1,5 +1,15 @@
 # Changelog
 
+## 2026.12.30 — skill style episode Bengkel + push 34
+- +1 skill orisinal `bengkel_episode_style`: style episode vertikal
+  Bengkel Repo & Rust acuan Weavon v8 (tema liquid glass A Peach/
+  B Sage Mint/C Lavender, presenter full body matte hanya saat lips
+  pas, teks kinetic bilingual, kata pemicu, sound pass, cover ekor
+  1 detik, kartu 90/920, audit 5 menit) + contact frame v8 SVG 136 KB.
+- Sync pembaruan dynamic_presenter_reel, phone_first_web_ui_check,
+  social_publishing_package_check dari workspace.
+- Total 34 skill.
+
 ## 2026.12.29 — skill zona layar + push 33
 - +1 skill orisinal `safe_zone_overlay`: zona aman 9:16 Reels/Shorts/TikTok,
   tabel 1080x1920 (inti gabungan x120-888 y288-1248, band praktis x60-920

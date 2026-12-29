@@ -48,7 +48,11 @@
 
 - Vary presenter scale, position, and crop across scenes with punch zooms, slides, and small idle movement. Cover jump cuts in a reused clip with a layout or element change at the cut. Move the presenter between beats as one continuous motion, including lowering a cropped figure out of the bottom edge, and check the transition frames themselves. No empty frame, no fade out and back in that reads as blinking, and no sudden position jump.
 
-- Spend generation credits on a new pose or clip only with the user's approval for that spend. Before generating, confirm which account owns the saved character and project the brief depends on, since two accounts can hold similar projects and asking the user to sign in to the wrong one wastes the attempt. Read the credit balance before, state the cost the tool shows, and report the balance after, saying plainly when an image cost nothing.
+- Spend generation credits on a new pose or clip only with the user's approval for that spend. Read the credit balance before, state the cost the tool shows, and report the balance after, saying plainly when an image cost nothing.
+
+- Gate identity on the actual reference asset, never on a text description. Name the person, account, project, saved character, outfit, and exact dialogue in one line before any spend, since two accounts can hold similar projects and the wrong one wastes the attempt. Upload the real character or logo asset as the reference when the tool accepts one, because describing a face or a logo in the prompt produces a lookalike stranger and a missing or wrong mark. When the saved character route is unavailable, stop and say so instead of generating the person another way, since an unrecognisable face breaks consistency across every later episode.
+
+- Test the outfit and identity in a still first. Get the face, logo placement, and logo proportion approved there before generating a speaking master or posting, keeping opening and closing outfits the same when the brief calls for one look.
 
 ## Gate every appearance on voice and lips
 
@@ -60,7 +64,7 @@
 
 - Check lip fit segment by segment against the final voiceover. Mark each appearance pass or fail by its hook words and time range, watching mouth start, mouth stop, and keyword beats, and state honestly when the fit is phrase level rather than word level.
 
-- Show the presenter only in segments whose lips pass. In a segment that fails, drop the presenter and let the voice explain over the interactive table, cards, or diagram lighting up item by item, then bring the presenter back at the next passing segment.
+- Show the presenter only in segments whose lips pass. In a segment that fails, drop the presenter and let the voice explain over the interactive table, cards, or diagram lighting up item by item, then bring the presenter back at the next passing segment. Time the exit to the mouth stopping, not to the segment ending, so the presenter never sits still and silent on screen while the voice carries on over the slide that should already have replaced them.
 
 - Use generated bookends when a reusable master cannot carry the lips. Generate a short opening, about 10 seconds, and a shorter closing, about 6 seconds, speaking the exact script lines for those beats, and keep the middle presenter free with percentages, tables, or diagram proof under the voice. Transcribe the generated dialogue before claiming a fit, since a dropped word or a misheard name drops the fit to phrase level, and say so in the report.
 
@@ -96,7 +100,9 @@
 
 - Snapshot every distinct layout from the final rendered file, not only from the composition preview. Confirm from those frames that layout, elements, and presenter position actually changed between scenes while the signature stage stayed recognisable.
 
-- Compare the snapshots against the reference mechanism and the standing style before asking the user to judge. Fix a sparse screen, a static scene, or a boxed presenter first when the brief forbids them.
+- Compare the snapshots against the reference mechanism and the standing style before asking the user to judge. Fix a sparse screen, a static scene, or a boxed presenter first when the brief forbids them. Check presenter clearance in the same pass, with a measured side margin and clear air between the head and the title.
+
+- Diff the new version against the last approved version and the standing procedure checklist item by item before sending. Background style, transitions, sound effect cues, presenter entry and exit timing, and layout choices the user already approved carry over unless the brief changed them, and a version that quietly drops one fails even when another part improved. Name any approved element that could not be carried over instead of letting the user discover the loss.
 
 - Overlay the platform safe zones on snapshots from the final file before sending it. Mark the bottom caption zone, the right hand button rail, and the top header, then check pill, watermark, chips, and card bases against those zones and confirm the eyeline stays stable across scenes. Move anything sitting in a danger zone and re-render, since a layout that looks fine full screen can hide under platform interface.
 
