@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026.12.30 — skill style episode Bengkel + push 34
+- Tema baru bengkel_episode_style: D Aurora (malam biru-hijau-ungu,
+  glass gelap) + E Pearl (mutiara terang, glass terang), palet hex
+  usulan belum teruji render, aturan kontras/ASLI/anti-flat.
 - +1 skill orisinal `bengkel_episode_style`: style episode vertikal
   Bengkel Repo & Rust acuan Weavon v8 (tema liquid glass A Peach/
   B Sage Mint/C Lavender, presenter full body matte hanya saat lips

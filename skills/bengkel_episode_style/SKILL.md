@@ -47,6 +47,29 @@ berganti tiap adegan di dalam warna yang sama.
 | A Peach Bengkel | krem-peach hangat, aksen oranye | rea-video |
 | B Sage Mint | mint pucat bersih, aksen hijau tua | Weavon v8 (contact referensi) |
 | C Lavender Soft | lavender lembut | cadangan episode berikutnya |
+| D Aurora | malam biru-hijau-ungu, liquid glass gelap tembus, aksen mint/cyan + ungu, teks krem terang | usulan 30 Des 2026, belum teruji render |
+| E Pearl | putih mutiara krem kilau pink-biru tipis, liquid glass terang, aksen oranye bengkel, teks gelap | usulan 30 Des 2026, belum teruji render |
+
+Palet usulan D/E (belum teruji render episode, beda dari A/B yang
+sudah dipakai; uji still + cek HP dulu sebelum episode):
+
+| Tema | Latar | Glass tint | Aksen | Teks |
+|---|---|---|---|---|
+| D Aurora | `#0b1026` malam, pita aurora `#2ee6a8`→`#35c4ff`→`#8b7bff` | gelap tembus `rgba(16,24,48,.55)` tepi `rgba(160,240,220,.5)` | mint/cyan `#35e0c8`, ungu `#8b7bff` | krem `#fff7ea` |
+| E Pearl | `#f7f1e8` mutiara, kilau `#f6d9e8`/`#d9e8f6` sangat tipis | terang `rgba(255,252,246,.55)` tepi `rgba(190,170,150,.55)` | oranye bengkel `#ff7a00`, kuning `#ffb703` | gelap `#2b2620` |
+
+- **D Aurora** cocok episode kota malam/teknologi/agent. Aurora
+  jadi corak latar bergerak pelan (pita cahaya melengkung
+  berlapis + bintang tipis), BUKAN gradient generik diam.
+  Kontras teks wajib terbaca ukuran HP, wajah presenter tidak
+  kalah gelap (rim/cahaya muka dijaga), label ASLI hijau tetap
+  terbaca beda dari mint tema (hijau ASLI lebih jenuh + chip
+  gelap di belakangnya).
+- **E Pearl** cocok episode bersih/premium/refleksi. Dilarang
+  putih flat generik: kilau mutiara (sapuan pink-biru sangat
+  tipis) + corak/nuansa topik wajib ada. Kartu glass terang
+  tepinya wajib terbaca di latar terang (tepi + bayangan halus,
+  bukan kartu hilang menyatu latar).
 
 - **Liquid glass** di semua kartu/chip/judul/meter: tembus cahaya,
   blur latar, tepi putih tipis, highlight dalam. Buktikan
