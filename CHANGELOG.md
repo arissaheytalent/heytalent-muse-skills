@@ -1,6 +1,9 @@
 # Changelog
 
 ## 2026.12.30 — skill style episode Bengkel + push 34
+- Perkeras bengkel_episode_style: band highlight atas kartu dilarang
+  (terbaca kampul keluar kotak), shine diagonal inset >=12px saja,
+  bukti crop zoom sudut kartu.
 - Perbaikan bengkel_episode_style: highlight/shine liquid glass wajib
   ter-clip border radius kartu, keluar kotak/dobel tepi = gagal audit.
 - Tema baru bengkel_episode_style: D Aurora (malam biru-hijau-ungu,
