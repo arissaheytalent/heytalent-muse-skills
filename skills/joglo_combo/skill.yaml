@@ -1,0 +1,5 @@
+name: "joglo_combo"
+title: "Joglo Combo"
+description: "Scene joglo 100% render-by-code: tangga kumulatif 8 step + combo 7 trik kota, satu scene kamera terkunci, geometri sama antar tahap, angka asli, label pengganti jujur. Skrip PIL+ffmpeg lokal teruji render sampel."
+category: "Video"
+include_in_prompt: true

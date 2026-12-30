@@ -1,5 +1,12 @@
 # Changelog
 
+## 2026.12.30 — skill joglo_combo + push 35
+- +1 skill orisinal `joglo_combo`: scene joglo 100% render-by-code, tangga
+  kumulatif 8 step + combo 7 trik kota, satu scene kamera terkunci,
+  geometri sama antar tahap, label pengganti jujur. Skrip PIL+ffmpeg
+  `scripts/joglo_combo.py` teruji render sampel 360x640 4 detik 96 frame.
+- Total 35 skill.
+
 ## 2026.12.30 — skill style episode Bengkel + push 34
 - Perkeras bengkel_episode_style: band highlight atas kartu dilarang
   (terbaca kampul keluar kotak), shine diagonal inset >=12px saja,
