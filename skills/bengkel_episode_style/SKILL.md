@@ -130,7 +130,15 @@ sudah dipakai; uji still + cek HP dulu sebelum episode):
 
 ## Layout zona (kanvas 1080×1920, skala 720×1280 = ×0,667)
 
-Angka penuh + skrip cek di `safe_zone_overlay`. Kunci style-nya:
+**Paket zona aman sudah termasuk skill ini** — baca
+`references/zona-aman-paket.md` sebelum storyboard/render/audit,
+skrip cek `references/safe_zone_overlay.py`. Jangan minta
+dijelaskan ulang. Ringkas wajib: inti x120–888 y288–1248,
+band x60–920 y180–1560, kolom tombol x>920 y840–1560 bersih,
+kiri inti x≥120/mutlak x≥60, kanan teks x≤888/kartu ≤920,
+atas bahaya y<180, bawah pill ≤y1560. Skala 720 batas kanan
+x613. Teks utuh dalam kotak wrap/shrink/clip, crop zoom wadah
+utuh semua beat/jenis wadah. Angka penuh:
 
 - **CARD_L=90, CARD_R=920** untuk SEMUA kartu utama/tabel glass
   (header, kartu bukti, meter, checklist, cover). Garis progress

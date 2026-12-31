@@ -154,9 +154,16 @@ thumbnail, lips pembuka tidak meleset).
 - Tidak ada teks keluar kotak chip/form/kartu/pill/tabel:
   wrap/shrink/clip, keterangan lama keluar dulu, bukti crop
   zoom frame asli semua beat.
-- Safe zone: kartu x90–920 (1080), kolom tombol x>920 bersih,
-  karaoke pill x90–920. Tanpa watermark teks bila sablon/logo
-  master sudah jadi penanda brand.
+- **Paket zona aman sudah termasuk skill ini** — baca
+  `references/zona-aman-paket.md` sebelum kertas/sampel/render,
+  skrip `references/safe_zone_overlay.py`. Jangan minta
+  dijelaskan ulang. Inti x120–888 y288–1248, band x60–920
+  y180–1560, kolom tombol x>920 y840–1560 bersih dari teks/
+  wajah/kartu/panah/karaoke. Kiri x≥120 inti/mutlak x≥60,
+  kanan teks x≤888 kartu x90–920, atas y<180 bahaya, bawah
+  pill ≤y1560, eyeline y950–1100. Skala 720 batas x613.
+  Karaoke pill x90–920. Crop zoom wadah utuh semua beat.
+  Tanpa watermark teks bila sablon/logo master penanda brand.
 - Cover: wajah mata terbuka ekspresi senyum dari frame master
   terbaik, hook bilingual raksasa, chip CTA, dinilai pemilik
   akun sebelum dipasang ke ekor.

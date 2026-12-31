@@ -30,6 +30,8 @@
       "files": [
         "SKILL.md",
         "references/contact-weavon-v8.svg",
+        "references/safe_zone_overlay.py",
+        "references/zona-aman-paket.md",
         "skill.yaml"
       ]
     },
@@ -187,6 +189,8 @@
       "files": [
         "SKILL.md",
         "references/contoh-kertas-narasi.md",
+        "references/safe_zone_overlay.py",
+        "references/zona-aman-paket.md",
         "scripts/cek_narasi.py",
         "skill.yaml"
       ]

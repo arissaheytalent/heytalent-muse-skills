@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026.12.31 — paket zona aman di skill Bengkel + narasi
+- `bengkel_episode_style` dan `narasi_niche_master_lips` kini
+  membawa `references/zona-aman-paket.md` + skrip overlay:
+  jarak kiri/kanan/atas/bawah, inti/band/kolom tombol,
+  teks utuh dalam kotak, crop zoom wadah utuh.
+- Agent tidak perlu dijelaskan ulang zona tiap episode.
+- Total tetap 36 skill.
+
 ## 2026.12.31 — skill narasi_niche_master_lips, total 36
 - +1 skill orisinal `narasi_niche_master_lips`: alur konten utuh
   cari niche (3-5 kandidat, pemilik akun memilih) → uji sendiri
