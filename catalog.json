@@ -1,5 +1,5 @@
 {
-  "version": "2026.12.30",
+  "version": "2026.12.31",
   "skills": [
     {
       "name": "animation_style_packs",
@@ -26,7 +26,7 @@
     },
     {
       "name": "bengkel_episode_style",
-      "description": "Style visual episode vertikal Bengkel Repo & Rust (acuan Weavon v8): tema liquid glass satu warna, presenter full body matte hanya saat lips pas, teks kinetic bilingual raksasa, kata pemicu, sound pass SFX, cover ekor 1 ",
+      "description": "Style visual episode vertikal Bengkel Repo & Rust (acuan Weavon v8): tema liquid glass satu warna + tema khas background menggambarkan logo/jenis dibahas, presenter hanya saat lips pas baju sablon sama pembuka-penutup-co",
       "files": [
         "SKILL.md",
         "references/contact-weavon-v8.svg",

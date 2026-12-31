@@ -4,7 +4,7 @@ Repo khusus skill Muse yang dikurasi dan diuji tim HeyTalent, diperbarui berkala
 Tujuannya satu: rekan satu tim tinggal clone, pasang, dan langsung pakai skill yang sama —
 tanpa mondar-mandir kirim file dan tanpa menebak mana yang sudah terbukti jalan.
 
-Versi: **2026.12.30** · 35 skill · lihat [catalog.json](catalog.json) dan [CHANGELOG.md](CHANGELOG.md)
+Versi: **2026.12.31** · 35 skill · lihat [catalog.json](catalog.json) dan [CHANGELOG.md](CHANGELOG.md)
 
 ## Cara pasang (untuk rekan tim)
 

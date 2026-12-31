@@ -1,5 +1,5 @@
 name: "bengkel_episode_style"
 title: "Bengkel Episode Style"
-description: "Style visual episode vertikal Bengkel Repo & Rust (acuan Weavon v8): tema liquid glass satu warna A Peach/B Sage Mint/C Lavender, presenter full body matte hanya saat lips pas, teks kinetic bilingual raksasa, kata pemicu, sound pass SFX, cover ekor 1 detik, safe zone 90/920, audit 5 menit."
+description: "Style visual episode vertikal Bengkel Repo & Rust (acuan Weavon v8): tema liquid glass satu warna + tema khas background menggambarkan logo/jenis dibahas, presenter hanya saat lips pas baju sablon sama pembuka-penutup-cover, teks kinetic bilingual raksasa, persentase kinetik + suara interaktif, cover senyum di belakang/ekor buat thumbnail, safe zone, audit 5 menit."
 category: "Video"
 include_in_prompt: true

@@ -1,5 +1,17 @@
 # Changelog
 
+## 2026.12.31 — bengkel_episode_style aturan final
+- Tema khas background wajib menggambarkan logo/jenis yang dibahas
+  (gear Sculta, filmstrip rea-video, gutter log Winc, binary+PDF Weavon).
+- Persentase kinetik besar bergerak + suara interaktif tick/ding/pop.
+- Tidak ada teks keluar kotak chip/form/kartu/pill/tabel; wrap/shrink/clip,
+  bukti crop zoom frame asli semua beat.
+- Cover senyum mata terbuka di belakang/ekor, baju pembuka = penutup =
+  cover sama persis, tanpa watermark teks.
+- Lips onset kata master, suara normal tanpa atempo/pitch, isi tanpa
+  karakter, jadwal YouTube 14.30 / IG 19.30 WIB terjadwal langsung posting.
+- Total tetap 35 skill.
+
 ## 2026.12.30 — skill joglo_combo + push 35
 - +1 skill orisinal `joglo_combo`: scene joglo 100% render-by-code, tangga
   kumulatif 8 step + combo 7 trik kota, satu scene kamera terkunci,

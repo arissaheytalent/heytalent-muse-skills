@@ -1,6 +1,6 @@
 # bengkel_episode_style — Style Episode Bengkel Repo & Rust
 
-description: Style visual episode vertikal Bengkel Repo & Rust (acuan Weavon v8): tema liquid glass satu warna, presenter full body matte hanya saat lips pas, teks kinetic bilingual raksasa, kata pemicu, sound pass SFX, cover ekor 1 detik, safe zone, audit 5 menit.
+description: Style visual episode vertikal Bengkel Repo & Rust (acuan Weavon v8): tema liquid glass satu warna + tema khas background menggambarkan logo/jenis dibahas, presenter hanya saat lips pas baju sablon sama pembuka-penutup-cover, teks kinetic bilingual raksasa, persentase kinetik + suara interaktif, cover senyum di belakang/ekor buat thumbnail, safe zone, audit 5 menit.
 
 Skill ini yang dibaca agent sebelum membuat/menilai episode Bengkel,
 supaya style tidak perlu dijelaskan ulang tiap kali. Acuan visual:
@@ -30,9 +30,9 @@ presenter/beat), `safe_zone_overlay` (angka zona),
   **ILUSTRASI** (mockup/peraga). Angka tidak dikarang.
 - Penonton lokal + luar: caption bilingual ID+EN, teks Inggris
   kinetic RAKSASA di frame, bukan subtitle kecil.
-- Tidak ada label AI visual di frame. Watermark sesuai brand
-  tujuan: Bengkel `@BengkelRepoRust` (jangan watermark personal
-  di channel Bengkel — terkesan reupload).
+- Tidak ada label AI visual di frame. Tanpa watermark teks:
+  sablon logo kaos master penanda brand (pemilik akun 30 Des 2026);
+  jangan watermark personal di channel Bengkel.
 - Posting hanya sesudah pemilik akun menyetujui teks + media
   final. Audit lolos bukan izin tayang.
 
@@ -86,11 +86,24 @@ sudah dipakai; uji still + cek HP dulu sebelum episode):
   sudut kartu sebelum final; kampul keluar = gagal audit.
 - Background senada tema + corak/nuansa topik episode. Background
   generik (gelap grid, gradient asal) dilarang.
+- **Tema khas background sesuai tema yang dibahas (wajib, koreksi
+  pemilik akun 31 Des 2026):** motif background menggambarkan logo atau
+  jenis repo/skill-nya, terbaca tanpa membaca teks kartu — bukan
+  cuma warna senada outfit. Contoh lolos: Sculta outline gear
+  oranye semua frame + gear hero; rea-video perforasi filmstrip
+  atas-bawah; Winc gutter nomor baris editor 1→41 juta + jendela
+  `big.log`; Weavon gutter binary 0/1 + jendela/lembar
+  `dokumen.pdf` label PDF. Motif konsisten pembuka–isi–penutup,
+  hanya di zona kosong: tidak menutup wajah/sablon/kartu/karaoke,
+  tidak masuk kolom tombol x>920. Latar polos satu warna tanpa
+  motif jenis = belum final.
 - Aksen oranye bengkel `#ff7a00`, kuning sorotan `#ffb703`, krem
   `#fff7ea`; hijau khusus label ASLI supaya penonton hafal artinya.
 - Outfit presenter nyambung tema (aksen outfit = warna tema),
-  sama persis pembuka dan penutup. Kaos berlogo Bengkel
-  proporsional boleh tanpa watermark terpisah.
+  sama persis pembuka dan penutup. Standar master kaos sablon
+  logo Bengkel: **baju pembuka = penutup = cover sama persis**
+  (sablon/rambut/mic/framing dicek berdampingan; beda baju =
+  gagal). Sablon logo penanda brand, tanpa watermark teks.
 
 ## Tipografi
 
@@ -103,6 +116,17 @@ sudah dipakai; uji still + cek HP dulu sebelum episode):
   headline lama keluar sebelum yang baru masuk.
 - Lapisan: latar → teks raksasa → presenter. Kata besar boleh
   lewat di belakang kepala/badan, bagian terbacanya tetap bersih.
+- **Tidak ada teks keluar kotak apa pun (wajib, koreksi pemilik akun
+  31 Des 2026, Weavon v17 detik 32–33 chip persentase bawah):**
+  teks di dalam chip, form, kartu, pill, tabel, meter, label,
+  dan kotak kinetik harus utuh di dalam ruang dalam kotaknya
+  dengan padding aman — tidak menembus tepi, tidak kepotong,
+  tidak menimpa border. Teks panjang di-wrap, font di-shrink
+  sampai muat, atau kotak dilebarkan; shine/highlight ter-clip
+  inset. Satu fokus keterangan aktif, keterangan lama keluar
+  dulu sebelum yang baru masuk. Bukti: crop zoom frame asli
+  render final semua beat, termasuk chip kinetik saat bergerak;
+  satu teks keluar kotak = gagal audit.
 
 ## Layout zona (kanvas 1080×1920, skala 720×1280 = ×0,667)
 
@@ -119,35 +143,38 @@ Angka penuh + skrip cek di `safe_zone_overlay`. Kunci style-nya:
 - Jarak antar kartu tetap (±38px), dasar kartu ≤ y1500, tidak
   ada elemen menimpa elemen lain. Tiap elemen zonanya sendiri:
   judul, chip, konten, label, CTA.
-- Watermark mulai x90 segaris tepi kiri kartu, y±1532, font ±28:
-  di atas caption platform (y>1560 bahaya), tidak nyenggol chip.
+- Tanpa watermark teks (sablon logo penanda brand).
 - Chip/bubble CTA boleh inset, tepi kanan ≤ x920, tidak masuk
-  kolom tombol kanan (x>920, y840–1560), tidak menimpa watermark.
+  kolom tombol kanan (x>920, y840–1560).
 - Inti aman x120–888 y288–1248; band praktis x60–920 y180–1560.
   Eyeline mata y950–1100 (patokan y1020), stabil antaradegan.
   Kepala presenter jauh dari judul, jarak aman kiri ada.
 
 ## Presenter
 
-- **Full body** kepala sampai sepatu bermargin, dua tangan utuh,
-  **tanpa frame bulat** sebagai bawaan. Lingkaran glass HANYA
-  perbaikan klip sumber yang terpotong (seperti Weavon v8:
-  bahu nempel garis bulat, potongan tangan tidak terlihat).
-  Master utuh tampil utuh.
+- Framing master template utuh bermargin (set repo/Rust/skill/
+  kode, sepinggang, rambut tergerai, mic sama), **tanpa frame
+  bulat**, tidak melayang/terpotong. Lingkaran glass HANYA
+  perbaikan klip sumber yang terpotong.
 - Mic wireless kecil hitam di kerah tengah dada, terlihat jelas.
   Bukan mic genggam besar, bukan headset.
 - Matte/cutout alpha (RVM): cek halo rambut/bahu/tangan/sepatu
   di ukuran HP + zoom 2×. Wajah dari karakter/referensi asli,
   bukan generate dari deskripsi teks.
 - **Hanya tampil saat lips pas.** Pembuka + penutup saja;
-  tengah episode suara + grafik bukti yang menyala tepat saat
-  disebut. Dialog selesai = presenter keluar diganti slide/konten
-  membesar ke tengah — jangan bengong diam sementara suara jalan
-  (koreksi rea-video detik 6–7).
-- Lips diretime per frasa ke timing narasi terukur, bukan stretch
-  rata. Nilai per frasa; jujur bila baru pas tingkat frasa/kata
-  kunci, bukan kata-per-kata. Suara final = suara talent
-  terkunci; suara master hanya gerakan/ekspresi/timing.
+  **isi episode tanpa karakter sama sekali** — tabel/kartu/grafik,
+  persentase kinetik, karaoke Caveat per kata pill x90–920
+  menyala tepat saat kata diucapkan. Dialog selesai = presenter
+  keluar, jangan bengong diam sementara suara jalan.
+- **Lips onset kata master + suara normal (wajib):** pembuka
+  master native cut tepat dialog selesai sebelum senyum, penutup
+  master native penuh sesudah materi, dialog kata master apa
+  adanya, tanpa retime/stretch/freeze/warp. Suara pembuka-penutup
+  suara Rissa sama persis narasi, speed normal, tanpa
+  atempo/pitch/speed-up, rantai EQ/kompresor/gain/limiter sama;
+  timing hanya offset chunk di jeda antarfrasa menyamakan onset
+  kata suara ke onset kata master asli per frasa. Bukti strip
+  mulut+waveform; rasa akhir telinga pemilik akun.
 - Pose akhir penutup meniru pose awal pembuka buat loop.
   Transisi masuk/keluar halus kontinu, tidak ada frame kosong
   atau kedip fade.
@@ -169,8 +196,7 @@ Angka penuh + skrip cek di `safe_zone_overlay`. Kunci style-nya:
   tanpa suara (tes bisu 3 detik), suara masuk dari detik 0.
 - Penutup: payoff jelas dan/atau **seamless loop** balik ke hook
   (pose, latar, kalimat terakhir mengalir ke kalimat pertama).
-  Pengecualian cover ekor di bawah mengubah loop jadi end-card
-  1 detik — itu disengaja, sebut apa adanya.
+  Cover di belakang/ekor video menjadi frame thumbnail, pembuka master native agar lips tidak meleset.
 
 ## Audio + sound pass (wajib)
 
@@ -179,29 +205,45 @@ Angka penuh + skrip cek di `safe_zone_overlay`. Kunci style-nya:
   buat cek telinga pemilik akun.
 - Mastering **-14 LUFS, true peak ≤-1 dBTP**, diukur ulang di
   render final. (Weavon v8 warisan -16,3 LUFS bukan patokan.)
-- **Sound pass standar Weavon v8**: whoosh tiap ganti beat, pop
-  kartu/chip muncul, click centang/tombol, riser meter naik,
-  impact cover. Cue nempel gerakan visualnya, SFX CC0 pelan
-  jauh di bawah suara (±10 dB di bawah VO). Episode tanpa SFX
-  = belum final. Musik (bila ada) sangat pelan di bawah suara;
-  satu kata tertutup musik = level turun/ganti.
+- **Persentase kinetik + suara interaktif wajib (koreksi pemilik akun
+  31 Des 2026):** angka/persentase bukti tampil besar sebagai
+  chip kinetik bergerak/hitung naik sejalan angka kartu saat
+  disebut, bukan angka diam kecil saja. Suara interaktif nempel
+  geraknya: tick pitch naik tiap hitungan kinetik, ding saat
+  angka mendarat, pop beat utama, whoosh ganti beat, click
+  centang/tombol, riser meter naik, impact cover. SFX pelan di
+  bawah suara (±10 dB di bawah VO) tapi terasa; terlalu pelan
+  sampai hilang = belum final (Weavon v16→v17). Episode tanpa
+  SFX = belum final. Musik sangat pelan di bawah suara; satu
+  kata tertutup musik = level turun/ganti.
 - Agent tidak mendengar seperti manusia: transkrip + loudness +
   timing cue = QA lapis kedua; sebut detik persis yang perlu
   dicek telinga pemilik akun.
 
 ## Cover + paket posting
 
-- **Cover gaya A** siap sebelum upload: wajah mata terbuka
-  besar, hook raksasa bilingual, chip CTA, watermark brand
-  benar, badge rata x90.
-- Cover **ditahan 1 detik di ekor video** supaya frame-nya bisa
-  dipilih jadi thumbnail Shorts/cover reel saat upload.
+- **Cover gaya A** siap sebelum upload: wajah **mata terbuka +
+  ekspresi senyum** besar (frame terbaik per 0,1 detik dari
+  master, mata tertutup/manyun ditolak; acuan senyum Sculta
+  lolos pemilik akun 31 Des 2026), baju kaos sablon sama
+  pembuka-penutup, hook raksasa bilingual, chip CTA, badge
+  rata x90, tanpa watermark teks.
+- Cover **dibuat di belakang/ekor video ±1 detik** supaya bisa
+  dipilih jadi thumbnail Shorts/cover reel saat upload dan lips
+  pembuka master tidak meleset (koreksi pemilik akun 31 Des 2026).
+  Cover dinilai pemilik akun dulu sebelum dipasang ke ekor;
+  memasangnya tidak menggeser isi/audio/lips.
 - Caption bilingual ID+EN + komentar info repo (tautan, lisensi,
   jalur coba, angka uji sendiri) disiapkan sejak naskah.
   Judul YouTube <60 karakter, nama repo di depan.
 - Story pendamping IG/FB sepaket posting. Urutan tayang:
   YouTube dulu → jeda nyata → IG → FB Page Bengkel. Tidak
   diborong bersamaan, CTA divariasikan antar-episode.
+- **Jadwal terkunci: YouTube 14.30 WIB, IG + Story 19.30 WIB**
+  hari tayang. **Yang sudah terjadwal langsung posting tepat
+  waktu tanpa konfirmasi ulang** (pemilik akun 31 Des 2026), laporkan
+  link sesudah live; hanya jadwal yang pemilik akun kunci, episode
+  belum lolos tetap menunggu persetujuan.
 - Pratinjau kecil dulu buat pemilik akun, HD menyusul.
 
 ## Contoh beat (pola, bukan naskah salin)
@@ -212,7 +254,7 @@ Angka penuh + skrip cek di `safe_zone_overlay`. Kunci style-nya:
 | Bukti | "kami uji sendiri, <angka>" | kartu ASLI, meter naik ke angka asli | angka disebut | "WE TESTED IT" |
 | Isi | fitur/batas satu-satu | checklist menyala per item | tiap item | label per item |
 | Batas jujur | "tapi masih <cacat>" | kartu ILUSTRASI/asli batas, Caveat coretan | kata batas | "STILL YOUNG" |
-| CTA | "komen <kata>, repo apa lagi?" | presenter balik, chip CTA, cover ekor | kata kunci | "COMMENT <WORD>" |
+| CTA | "komen <kata>, repo apa lagi?" | presenter balik, chip CTA, cover belakang | kata kunci | "COMMENT <WORD>" |
 
 ## Gerbang lolos — audit 5 menit sebelum publish
 
@@ -220,21 +262,27 @@ Semua harus ya; satu tidak = perbaiki/render ulang:
 
 1. Tes bisu 3 detik: wajah, hook, gerak kebaca tanpa suara.
 2. Mute + hapus teks: tiap beat tetap kebaca kejadiannya.
-3. Safe zone overlay di frame final: kartu 90/920, watermark
-   x90, tidak ada teks di header/caption/kolom tombol, eyeline
-   stabil, cover ekor utuh.
-4. Presenter: full body utuh (atau lingkaran perbaikan beralasan),
-   tangan utuh, mic kerah, matte bersih, lips per frasa lolos,
-   keluar tepat dialog selesai.
-5. Satu warna tema konsisten, liquid glass terbukti, tanpa band highlight atas,
-   shine diagonal inset tidak menyentuh border (cek crop zoom sudut), Caveat
-   satu aksen per adegan, tidak ada tumpukan elemen.
-6. Audio terukur -14 LUFS/TP ≤-1, sound pass cue nempel beat,
-   detik cek telinga disebut.
+3. Safe zone overlay di frame final: kartu 90/920, tanpa
+   watermark teks, tidak ada teks di header/caption/kolom tombol, eyeline
+   stabil, cover belakang utuh. Crop zoom frame asli semua beat:
+   tidak ada teks keluar kotak chip/form/kartu/pill/tabel apa
+   pun (wrap/shrink/clip terbukti, termasuk chip kinetik).
+4. Presenter: framing master utuh, mic kerah, matte bersih,
+   lips onset kata master suara normal lolos (strip waveform),
+   isi tanpa karakter, keluar tepat dialog selesai.
+5. Satu warna tema konsisten + tema khas background
+   menggambarkan logo/jenis dibahas (terbaca tanpa teks kartu),
+   liquid glass terbukti, tanpa band highlight atas, shine
+   diagonal inset tidak menyentuh border (cek crop zoom sudut),
+   Caveat satu aksen per adegan, tidak ada tumpukan elemen.
+6. Audio terukur -14 LUFS/TP ≤-1, persentase kinetik bergerak
+   sejalan angka kartu + suara interaktif (tick/ding/pop)
+   nempel beat, detik cek telinga disebut.
 7. Label ASLI/ILUSTRASI benar, angka bukti asli, batas jujur
    tidak dipotong.
-8. Watermark brand tujuan benar, caption bilingual, cover A +
-   ekor 1 detik, komentar repo siap, Story siap.
+8. Baju pembuka = penutup = cover sama persis, caption
+   bilingual, cover A senyum mata terbuka di belakang/ekor buat
+   thumbnail, komentar repo siap, Story siap.
 9. Payoff/loop dicek di file render, bukan diasumsikan.
 10. Persetujuan pemilik akun atas teks + media final — gerbang
     terakhir, bukan formalitas.
