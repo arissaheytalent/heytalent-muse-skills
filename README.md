@@ -4,7 +4,7 @@ Repo khusus skill Muse yang dikurasi dan diuji tim HeyTalent, diperbarui berkala
 Tujuannya satu: rekan satu tim tinggal clone, pasang, dan langsung pakai skill yang sama —
 tanpa mondar-mandir kirim file dan tanpa menebak mana yang sudah terbukti jalan.
 
-Versi: **2026.12.31** · 35 skill · lihat [catalog.json](catalog.json) dan [CHANGELOG.md](CHANGELOG.md)
+Versi: **2026.12.31** · 36 skill · lihat [catalog.json](catalog.json) dan [CHANGELOG.md](CHANGELOG.md)
 
 ## Cara pasang (untuk rekan tim)
 
@@ -30,7 +30,7 @@ git pull
 
 | Kelompok | Skill |
 |---|---|
-| Video render-by-code | `diorama_video`, `bedah_video`, `animation_style_packs` (/kolase /bongkar /gamejadul /simrumah), `framework_picker`, `dynamic_presenter_reel`, `hyperframes`, `remotion`, `motion_broll`, `sound_effects`, `emil_animation`, `sample_first_video_production`, `ffmpeg_finishing`, `safe_zone_overlay`, `bengkel_episode_style`, `joglo_combo` |
+| Video render-by-code | `diorama_video`, `bedah_video`, `animation_style_packs` (/kolase /bongkar /gamejadul /simrumah), `framework_picker`, `dynamic_presenter_reel`, `hyperframes`, `remotion`, `motion_broll`, `sound_effects`, `emil_animation`, `sample_first_video_production`, `ffmpeg_finishing`, `safe_zone_overlay`, `bengkel_episode_style`, `joglo_combo`, `narasi_niche_master_lips` |
 | Produksi AI video | `google_flow_video_production`, `video_prompt_segments`, `muse_video_prompt`, `awesome_muse_prompts` |
 | Konten & riset | `creator_trend_research`, `last30days`, `youtube_agent_skill`, `social_publishing_package_check`, `humanizer`, `stop-slop` |
 | Audio & 3D | `earshot`, `sculta`, `free_gpu_model_test` |

@@ -182,6 +182,16 @@
       ]
     },
     {
+      "name": "narasi_niche_master_lips",
+      "description": "Alur konten utuh dari cari niche sampai episode jadi: riset kandidat niche dipilih pemilik akun, uji sendiri satu repo/skill satu angka bukti, susun narasi hook-angka-bukti-batas-payoff-CTA per beat kata pemicu, gabung video master pembuka-penutup dialog apa adanya, suara normal, lips onset kata master.",
+      "files": [
+        "SKILL.md",
+        "references/contoh-kertas-narasi.md",
+        "scripts/cek_narasi.py",
+        "skill.yaml"
+      ]
+    },
+    {
       "name": "phone_first_web_ui_check",
       "description": "",
       "files": [

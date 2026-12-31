@@ -1,5 +1,16 @@
 # Changelog
 
+## 2026.12.31 — skill narasi_niche_master_lips, total 36
+- +1 skill orisinal `narasi_niche_master_lips`: alur konten utuh
+  cari niche (3-5 kandidat, pemilik akun memilih) → uji sendiri
+  satu angka bukti → kertas narasi hook-angka-bukti-batas-payoff-CTA
+  per beat kata pemicu → gabung master pembuka-penutup pemberian
+  pemilik akun dialog apa adanya → suara normal tanpa atempo,
+  lips onset kata master per frasa → cover senyum ekor → audit.
+- Skrip `scripts/cek_narasi.py` teruji pada contoh kertas
+  `references/contoh-kertas-narasi.md` (struktur + dialog utuh).
+- Total 36 skill.
+
 ## 2026.12.31 — bengkel_episode_style aturan final
 - Tema khas background wajib menggambarkan logo/jenis yang dibahas
   (gear Sculta, filmstrip rea-video, gutter log Winc, binary+PDF Weavon).
